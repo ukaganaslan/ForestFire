@@ -44,4 +44,39 @@ Preferences and event history are stored in browser `localStorage`. Current simu
 
 ## Safety and scope
 
-Risk scores (0–29 low, 30–59 moderate, 60–79 high, 80–100 critical) use illustrative rules for a product demonstration. They are **not scientifically validated wildfire detection criteria**. ForestGuard AI is not an operational emergency warning service.
+Risk scores (0–29 low, 30–59 moderate, 60–79 high, 80–100 critical) use illustrative rules for a product demonstration. They are **not scientifically validated wildfire detection criteria**. ForestGuard AI is not an operational emergency warning service. 
+
+## Academic Project Context
+
+This prototype is developed as part of the SENG 491–492
+Graduation Project at Çankaya University, Department of
+Software Engineering.
+
+- **Project:** Forest Fire Indicator Monitoring and Warning System
+- **Group:** 10
+- **Advisor:** Sacip Toker
+
+### Team Members
+
+- Ümit Kağan Aslan
+- Ülkü İlayda Ay
+- Mustafa Yusuf Onur
+
+### Current Prototype and Future Development
+
+The current running skeleton demonstrates the monitoring
+interface and warning workflow using simulated environmental
+data.
+
+The planned system includes ESP32-based sensor stations,
+LoRa communication, a FastAPI backend, PostgreSQL storage,
+and a React monitoring interface.
+
+A separate machine-learning research component will evaluate
+Random Forest, Support Vector Machine, Logistic Regression,
+and Soft Voting using the published Industrial Hall dataset.
+
+The current simulation is a preliminary demonstration and
+does not represent the final hardware configuration or
+validated machine-learning results.
+
