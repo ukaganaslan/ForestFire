@@ -1,4 +1,4 @@
-# ForestGuard AI
+# wildfire early warning and environmental monitoring prototype
 
 An interactive, browser-only wildfire early warning and environmental monitoring prototype. All stations, readings, incidents, and insights are simulated locally. No account, API key, sensor, server, or database is needed.
 
